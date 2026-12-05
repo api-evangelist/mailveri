@@ -1,0 +1,28 @@
+aid: mailveri
+name: MailVeri
+description: 'MailVeri is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/mailveri/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-05'
+modified: '2026-12-05'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://mailveri.com
+- type: Documentation
+  url: https://mailveri.com/docs/api
+x-submission-notes: Email verification REST API + MCP; docs at mailveri.com/docs/api
+x-submission-probe: 'root 200 294266b ->mailveri.com/ | fake 404 110749b ->mailveri.com/zzz-not-a-real-path-9137
+  | oas 404 110749b ->mailveri.com/openapi.json | llms 200 19419b ->mailveri.com/llms.txt '
